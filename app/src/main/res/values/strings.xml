@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">短信转发器</string>
+    <string name="service_notification_title">短信转发器运行中</string>
+    <string name="service_notification_content">正在监控验证码短信...</string>
+</resources>

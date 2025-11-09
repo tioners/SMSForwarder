@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="步骤 2: 发送邮箱设置"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="32dp" />
+
+        <EditText
+            android:id="@+id/etSenderEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="发送邮箱地址 (如: your@163.com)"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:id="@+id/etSenderPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="邮箱密码/授权码"
+            android:inputType="textPassword"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="邮箱服务商:"
+            android:layout_marginTop="16dp" />
+
+        <Spinner
+            android:id="@+id/spinnerSmtpProvider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+        <!-- ✅ 新增：手动输入区域 -->
+        <LinearLayout
+            android:id="@+id/layoutManualSmtp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="16dp">
+
+            <EditText
+                android:id="@+id/etSmtpHost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="SMTP服务器地址 (如: smtp.163.com)" />
+
+            <EditText
+                android:id="@+id/etSmtpPort"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="端口号 (如: 465)"
+                android:inputType="number"
+                android:layout_marginTop="8dp" />
+
+            <CheckBox
+                android:id="@+id/checkboxSsl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="使用SSL加密"
+                android:checked="true"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="32dp">
+
+            <Button
+                android:id="@+id/btnTest"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="测试并保存" />
+
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="下一步"
+                android:layout_marginStart="16dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

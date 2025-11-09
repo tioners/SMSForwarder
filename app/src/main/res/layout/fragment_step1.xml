@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="步骤 1: 权限设置"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <CheckBox
+        android:id="@+id/checkSmsPermission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="授予短信读取权限"
+        android:checked="false"
+        android:padding="16dp" />
+
+    <CheckBox
+        android:id="@+id/checkBatteryOptimization"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="允许后台运行（忽略电池优化）"
+        android:checked="false"
+        android:padding="16dp" />
+
+    <!-- ✅ 新增：短信测试区域 -->
+    <Button
+        android:id="@+id/btnTestSms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="测试读取最新短信"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvSmsTestResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="下一步"
+        android:layout_marginTop="32dp" />
+</LinearLayout>
